@@ -34,7 +34,7 @@
   "name": "Franchetti Raw Converter Pro",
   "applicationCategory": "MultimediaApplication",
   "applicationSubCategory": "Sviluppo RAW",
-  "operatingSystem": "Windows 10, Windows 11, Linux, macOS",
+  "operatingSystem": "Windows 10, Windows 11, Linux",
   "softwareVersion": "2.59.0",
   "inLanguage": "it, en",
   "description": "Sviluppo RAW e JPEG in locale: tono che protegge le luci, denoise guidato, LUT 3D, preset portabili e batch. Gratuito, senza account.",
@@ -843,10 +843,10 @@
         <div data-reveal>
           <span class="eyebrow">Linux e macOS · build sperimentale</span>
           <h2>Il RAW non conosce<br>un solo <em>sistema</em>.</h2>
-          <p>Lo stesso motore di sviluppo, lo stesso batch, gli stessi preset. Su Linux c'è un pacchetto già compilato: tre comandi e parte, senza Python. Su macOS un doppio clic. Il sorgente resta per chi vuole compilare o modificare il programma.</p>
+          <p>Lo stesso motore di sviluppo, lo stesso batch, gli stessi preset. Su Linux c'è un pacchetto già compilato: tre comandi e parte, senza Python. Per macOS esiste il sorgente con una guida all'avvio: non c'è un binario provato su un Mac.</p>
           <div class="lx-chips">
             <span class="lx-chip">Stesso motore di Windows</span>
-            <span class="lx-chip">macOS · 130 KB</span>
+            <span class="lx-chip">macOS · solo sorgente</span>
             <span class="lx-chip">Linux · 149,6 MB</span>
             <span class="lx-chip">Nessuna registrazione</span>
             <span class="lx-chip lx-chip--warn">Sperimentale</span>
@@ -940,23 +940,23 @@
             </span>
             <span class="lx-badge">Mai provata su Mac</span>
           </div>
-          <h3>macOS</h3>
-          <p class="lx-card__sub">Apple Silicon · Intel</p>
-          <p>Un pacchetto con avvio automatico: doppio clic e parte, senza digitare comandi. Se preferisci, gli stessi comandi restano nella guida.</p>
+          <h3>macOS — solo sorgente</h3>
+          <p class="lx-card__sub">Apple Silicon · Intel · non provato</p>
+          <p>Non esiste un binario macOS provato su hardware Apple. Lo ZIP contiene il sorgente 2.59.0 e una guida per avviarlo con Python; non è un bundle <code>.app</code> e non è firmato.</p>
           <ul class="lx-list">
-            <li>Python 3.11 o 3.12 con Tk</li>
-            <li>Avvio con doppio clic, ambiente incluso</li>
-            <li>Log in <code>~/Library/Application Support/</code></li>
+            <li>Sorgente Python 2.59.0</li>
+            <li>Avvio assistito con Python 3.11 o 3.12 e Tk</li>
+            <li>Mai provato su una macchina Apple reale</li>
             <li>Nessun bundle <code>.app</code> firmato</li>
           </ul>
           <div class="lx-card__actions">
             <a class="btn btn--primary" href="downloads/Franchetti_Raw_Converter_macOS_2.59.0.zip" download>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
-              Scarica per macOS
+              Scarica il sorgente
             </a>
             <a class="btn btn--ghost" href="linux.html#macos">Guida macOS</a>
           </div>
-          <span class="lx-card__meta">ZIP · 133.048 byte · avvio assistito · 2.59.0</span>
+          <span class="lx-card__meta">ZIP · 133.048 byte · solo sorgente · 2.59.0</span>
         </article>
       </div>
 
@@ -966,13 +966,13 @@
           <span class="lx-step__n">01</span>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
           <h3>Scarica il pacchetto</h3>
-          <p>Su Linux un archivio già compilato, su macOS uno ZIP con avvio assistito. Il sorgente è a parte, per chi vuole compilare.</p>
+          <p>Su Linux un archivio già compilato; per macOS lo ZIP contiene il sorgente e la guida, non un binario provato.</p>
         </div>
         <div class="lx-step" data-reveal>
           <span class="lx-step__n">02</span>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 7 4 5-4 5"/><path d="M12 17h7"/></svg>
           <h3>Scompatta</h3>
-          <p>Su Linux: <code>tar -xzf</code>, poi <code>cd FranchettiRawConverterPro</code>. Su macOS: doppio clic sul file di avvio. Python non serve.</p>
+          <p>Su Linux: <code>tar -xzf</code>, poi <code>cd FranchettiRawConverterPro</code>. Su macOS: Python 3.11 o 3.12 con Tk, come spiegato nella guida.</p>
         </div>
         <div class="lx-step" data-reveal>
           <span class="lx-step__n">03</span>
@@ -1066,7 +1066,7 @@ python3 main.py</pre>
           <h3>Lo stesso RAW, sviluppato dallo stesso codice.</h3>
           <p>Windows, Linux e macOS condividono la pipeline: bilanciamento del bianco, demosaic, protezione luci, denoise, nitidezza. Cambia solo il modo in cui l'applicazione viene avviata.</p>
           <div class="lx-chips">
-            <span class="lx-chip">27 formati RAW</span>
+            <span class="lx-chip">25+ formati RAW</span>
             <span class="lx-chip">Batch ricorsivo</span>
             <span class="lx-chip">Preset portabili</span>
             <span class="lx-chip">LUT 3D</span>
